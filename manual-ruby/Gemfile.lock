@@ -2,7 +2,7 @@ GEM
   remote: https://rubygems.org/
   specs:
     Ascii85 (1.0.3)
-    addressable (2.9.0)
+    addressable (2.10.0)
       public_suffix (>= 2.0.2, < 8.0)
     afm (0.2.2)
     asciidoctor (2.0.10)
@@ -45,7 +45,7 @@ GEM
     prawn-templates (0.1.2)
       pdf-reader (~> 2.0)
       prawn (~> 2.2)
-    public_suffix (7.0.5)
+    public_suffix (7.1.0)
     ruby-rc4 (0.1.5)
     safe_yaml (1.0.5)
     text-hyphen (1.4.1)
