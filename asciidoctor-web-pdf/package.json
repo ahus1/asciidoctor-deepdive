@@ -2,8 +2,8 @@
   "name": "example",
   "version": "1.0.0",
   "dependencies": {
-    "asciidoctor": "^2.0.3",
-    "asciidoctor-pdf": "1.0.0-alpha.10"
+    "asciidoctor": "^2.2.9",
+    "asciidoctor-pdf": "1.0.3"
   },
   "scripts": {
     "pdf": "asciidoctor-web-pdf manual.adoc",
